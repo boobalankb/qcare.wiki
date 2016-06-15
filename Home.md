@@ -60,7 +60,7 @@ These are the API endpoints at present for QCare. This page will be updated once
 <table>
     <tr>
         <td>Endpoint</td>
-        <td> <code>GET</code> http://local.qcare.com/api/v1/password/reset </td>
+        <td> <code>POST</code> http://local.qcare.com/api/v1/password/reset </td>
     </tr>
     <tr>
         <td>Fields</td>
