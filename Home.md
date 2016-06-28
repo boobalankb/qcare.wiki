@@ -116,7 +116,10 @@ All protected api requests beyond login should send an HTTP Authorization header
 
         	lat (string) - Geo Representational latitude co-ordinate <hr />
         	lng (string) - Geo Representational longitude co-ordinate <hr />
-        	distance (int) - Radius from lat, lng to be searched
+        	distance (int) - Radius from lat, lng to be searched <hr />
+
+        	page (int) - page number 
+        	per_page (int) - number of items per page
         </td>
     </tr>
 </table>
