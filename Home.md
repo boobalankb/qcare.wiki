@@ -118,8 +118,22 @@ All protected api requests beyond login should send an HTTP Authorization header
         	lng (string) - Geo Representational longitude co-ordinate <hr />
         	distance (int) - Radius from lat, lng to be searched <hr />
 
-        	page (int) - page number 
+        	page (int) - page number <br />
         	per_page (int) - number of items per page
+        </td>
+    </tr>
+</table>
+
+### Charity Detail
+<table>
+    <tr>
+        <td> Endpoint</td>
+        <td> <code>GET</code> http://local.qcare.com/api/v1/charities/{id}</td>
+    </tr>
+    <tr>
+        <td>Fields</td>
+        <td>
+        	{id} (required) - Replace with actual charity ID
         </td>
     </tr>
 </table>
