@@ -108,15 +108,15 @@ All protected api requests beyond login should send an HTTP Authorization header
     <tr>
         <td>Fields</td>
         <td>
-        	q (string) - Search by charity name <br />
-        	category (id) - filters charities by this category <br />
-        	cause (string) - filters charities that are tagged with this cause <br />
+        	q (string) - Search by charity name <hr />
+        	category (id) - filters charities by this category <hr />
+        	cause (string) - filters charities that are tagged with this cause <hr />
 
-        	NOTE: All these three params should be passed for geo based search, failing will bypass geo search and return results for any other filter applied
+        	NOTE: All these three params should be passed for geo based search, failing will bypass geo search and return results for any other filter applied<br />
 
-        	lat (string) - Geo Representational latitude co-ordinate <br />
-        	lng (string) - Geo Representational longitude co-ordinate <br />
-        	distance (int) - Radius from lat, lng to be searched         	
+        	lat (string) - Geo Representational latitude co-ordinate <hr />
+        	lng (string) - Geo Representational longitude co-ordinate <hr />
+        	distance (int) - Radius from lat, lng to be searched
         </td>
     </tr>
 </table>
