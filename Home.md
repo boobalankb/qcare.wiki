@@ -72,6 +72,22 @@ These are the API endpoints at present for QCare. This page will be updated once
     </tr>
 </table>
 
+**Simple Password Reset**
+<table>
+    <tr>
+        <td>Endpoint</td>
+        <td> <code>POST</code> http://local.qcare.com/api/v1/password/reset </td>
+    </tr>
+    <tr>
+        <td>Fields</td>
+        <td> email </td>
+    </tr>
+    <tr>
+        <td></td>
+        <td> Retrieves user password and emails it to his/her email ID </td>
+    </tr>
+</table>
+
 ### NOTE:
 All protected api requests beyond login should send an HTTP Authorization header with the bearer token.
 {token} should be replaced with actual auth token returned by login response
